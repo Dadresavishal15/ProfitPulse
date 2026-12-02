@@ -1,0 +1,59 @@
+// ProfitPulse DAX Measures
+// Sales
+Total Revenue = SUM(fact_order_items[net_revenue])
+Gross Revenue = SUM(fact_order_items[gross_revenue])
+Total Orders = DISTINCTCOUNT(fact_orders[order_id])
+Total Quantity Sold = SUM(fact_order_items[quantity])
+Average Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+// Profitability
+COGS = SUMX(fact_order_items, fact_order_items[quantity] * fact_order_items[unit_cost])
+Gross Profit = [Total Revenue] - [COGS]
+Gross Margin % = DIVIDE([Gross Profit], [Total Revenue])
+Operating Expenses = SUM(fact_expenses[amount])
+Operating Profit = [Gross Profit] - [Operating Expenses]
+Operating Margin % = DIVIDE([Operating Profit], [Total Revenue])
+Discount Amount = SUM(fact_order_items[discount_amount])
+Discount % of Revenue = DIVIDE([Discount Amount], [Gross Revenue])
+
+// Growth
+Revenue Previous Month = CALCULATE([Total Revenue], DATEADD(dim_date[date_key], -1, MONTH))
+Revenue MoM Growth % = DIVIDE([Total Revenue] - [Revenue Previous Month], [Revenue Previous Month])
+Revenue Previous Year = CALCULATE([Total Revenue], DATEADD(dim_date[date_key], -1, YEAR))
+Revenue YoY Growth % = DIVIDE([Total Revenue] - [Revenue Previous Year], [Revenue Previous Year])
+Profit MoM Growth = [Gross Profit] - CALCULATE([Gross Profit], DATEADD(dim_date[date_key], -1, MONTH))
+Profit YoY Growth = [Gross Profit] - CALCULATE([Gross Profit], DATEADD(dim_date[date_key], -1, YEAR))
+
+// Customers
+Total Customers = DISTINCTCOUNT(dim_customer[customer_id])
+New Customers = CALCULATE([Total Customers], dim_customer[first_purchase_date] >= MIN(dim_date[date_key]))
+Returning Customers = CALCULATE([Total Customers], [Total Orders] > 1)
+Repeat Customer Rate = DIVIDE([Returning Customers], [Total Customers])
+Average Orders Per Customer = DIVIDE([Total Orders], [Total Customers])
+Customer Lifetime Value = DIVIDE([Total Revenue], [Total Customers])
+
+// Marketing
+Total Marketing Spend = SUM(fact_campaigns[marketing_spend])
+Campaign Revenue = SUM(fact_campaigns[conversions]) * 1000
+Campaign ROI = DIVIDE([Campaign Revenue] - [Total Marketing Spend], [Total Marketing Spend])
+ROAS = DIVIDE([Campaign Revenue], [Total Marketing Spend])
+Cost Per Acquisition = DIVIDE([Total Marketing Spend], SUM(fact_campaigns[conversions]))
+Conversion Rate = DIVIDE(SUM(fact_campaigns[conversions]), SUM(fact_campaigns[clicks]))
+Cost Per Click = DIVIDE([Total Marketing Spend], SUM(fact_campaigns[clicks]))
+
+// Operations
+Total Returns = SUM(fact_order_items[returned_quantity])
+Return Rate = DIVIDE([Total Returns], [Total Quantity Sold])
+Refund Amount = SUM(fact_returns[refund_amount])
+Inventory Value = SUM(fact_inventory[inventory_value])
+Inventory Turnover = DIVIDE([COGS], [Inventory Value])
+Days Inventory Outstanding = DIVIDE(365, [Inventory Turnover])
+Slow Moving Inventory = CALCULATE(COUNTROWS(fact_inventory), fact_inventory[units_sold_period] < 10)
+Stockout Rate = DIVIDE(SUM(fact_inventory[stockout_flag]), COUNTROWS(fact_inventory))
+
+// Business Performance
+Target Achievement % = DIVIDE([Total Revenue], [Total Revenue]) // replace with target table
+Revenue Variance = [Total Revenue] - [Total Revenue]
+Profit Variance = [Gross Profit] - [Gross Profit]
+Discount Impact = [Discount Amount]
+Estimated Profit Leakage = [Discount Amount] + [Refund Amount]

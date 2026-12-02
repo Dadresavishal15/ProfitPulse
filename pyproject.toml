@@ -1,0 +1,10 @@
+[project]
+name = "profitpulse"
+version = "0.1.0"
+description = "Business Performance & Profitability Intelligence platform (synthetic data)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

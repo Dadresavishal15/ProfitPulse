@@ -1,0 +1,251 @@
+product_id,product_name,category,subcategory,brand,unit_cost,selling_price,supplier,product_status,gross_margin_pct
+PROD00001,Aurora Personal Care 1,Groceries,Personal Care,Core,4903.26,5577.96,Supplier B,Active,0.12095819977195961
+PROD00002,Prime Makeup 2,Beauty,Makeup,Core,2607.32,3981.6,Supplier B,Active,0.3451577255374723
+PROD00003,Nova Men 3,Apparel,Men,Zenith,1013.93,1516.85,Supplier D,Slow-moving,0.33155552625506807
+PROD00004,Nova Makeup 4,Beauty,Makeup,Aurora,3263.41,6521.14,Supplier E,Active,0.4995644933247868
+PROD00005,Nova Beverages 5,Groceries,Beverages,Aurora,335.44,383.09,Supplier A,Active,0.12438330418439526
+PROD00006,Core Beverages 6,Groceries,Beverages,Core,977.17,1099.72,Supplier E,Active,0.11143745680718735
+PROD00007,NovaPro Personal Care 7,Groceries,Personal Care,Prime,2652.38,2811.89,Supplier B,Active,0.05672697011618512
+PROD00008,Vertex Beverages 8,Groceries,Beverages,Vertex,3718.75,4203.83,Supplier D,Slow-moving,0.11539001339254916
+PROD00009,Aurora Outdoor 9,Sports,Outdoor,Pulse,3378.29,4141.69,Supplier D,Active,0.18432089316197003
+PROD00010,Aurora Footwear 10,Apparel,Footwear,Aurora,2640.8,4502.24,Supplier E,Active,0.41344752834144777
+PROD00011,Prime Beverages 11,Groceries,Beverages,Vertex,3632.09,4069.24,Supplier B,Active,0.1074279226587765
+PROD00012,Zenith Decor 12,Home & Kitchen,Decor,Core,1492.21,2073.48,Supplier D,Discontinued,0.28033547466095643
+PROD00013,Aurora Kids 13,Apparel,Kids,Nova,1899.77,2954.78,Supplier B,Active,0.35705196325953203
+PROD00014,NovaPro Personal Care 14,Groceries,Personal Care,Pulse,2768.23,3062.97,Supplier D,Active,0.09622686477503854
+PROD00015,Zenith Laptops 15,Electronics,Laptops,Zenith,4051.34,4404.95,Supplier C,Active,0.08027559904198678
+PROD00016,Pulse Accessories 16,Electronics,Accessories,Nova,4401.23,5577.07,Supplier D,Active,0.210834721457683
+PROD00017,Zenith Makeup 17,Beauty,Makeup,Zenith,3662.74,6093.51,Supplier E,Discontinued,0.3989113007117409
+PROD00018,Vertex Audio 18,Electronics,Audio,Nova,1185.2,1353.37,Supplier A,Active,0.12426018014290242
+PROD00019,NovaPro Staples 19,Groceries,Staples,Aurora,3602.01,3815.73,Supplier D,Discontinued,0.05601025229772542
+PROD00020,Core Beverages 20,Groceries,Beverages,Pulse,4437.68,4784.63,Supplier E,Slow-moving,0.0725134440907656
+PROD00021,NovaPro Fragrance 21,Beauty,Fragrance,Core,3288.09,6121.31,Supplier E,Slow-moving,0.46284537133391385
+PROD00022,NovaPro Snacks 22,Groceries,Snacks,Core,512.99,591.87,Supplier C,Active,0.1332725091658641
+PROD00023,Prime Personal Care 23,Groceries,Personal Care,Prime,2453.39,2804.81,Supplier C,Active,0.12529190925588546
+PROD00024,Aurora Team Sports 24,Sports,Team Sports,Vertex,2502.84,3054.94,Supplier A,Active,0.1807236803341473
+PROD00025,Nova Apparel 25,Sports,Apparel,Aurora,4204.65,5499.36,Supplier C,Active,0.23542921358121674
+PROD00026,Aurora Laptops 26,Electronics,Laptops,Prime,4523.01,5062.71,Supplier B,Active,0.10660298535764438
+PROD00027,NovaPro Appliances 27,Home & Kitchen,Appliances,NovaPro,1077.94,1508.22,Supplier D,Active,0.2852899444378141
+PROD00028,Pulse Personal Care 28,Groceries,Personal Care,NovaPro,1521.47,1765.75,Supplier B,Discontinued,0.13834348010760297
+PROD00029,Vertex Apparel 29,Sports,Apparel,Prime,90.88,128.87,Supplier A,Slow-moving,0.29479320245208357
+PROD00030,NovaPro Haircare 30,Beauty,Haircare,NovaPro,4058.85,5959.65,Supplier A,Active,0.3189449044826458
+PROD00031,Zenith Men 31,Apparel,Men,Aurora,1457.1,2109.92,Supplier D,Slow-moving,0.30940509592780774
+PROD00032,Core Audio 32,Electronics,Audio,Core,4169.52,4653.43,Supplier B,Active,0.10398996009395217
+PROD00033,Vertex Decor 33,Home & Kitchen,Decor,Zenith,2671.68,3422.84,Supplier E,Active,0.2194551892580431
+PROD00034,Vertex Snacks 34,Groceries,Snacks,Zenith,4351.32,4806.44,Supplier E,Active,0.09468962475345577
+PROD00035,Pulse Snacks 35,Groceries,Snacks,Prime,1124.21,1208.83,Supplier C,Discontinued,0.07000157176774227
+PROD00036,Aurora Fitness 36,Sports,Fitness,Nova,148.69,215.15,Supplier E,Active,0.30890076690680923
+PROD00037,Aurora Apparel 37,Sports,Apparel,Zenith,2065.32,3000.6,Supplier D,Active,0.31169766046790637
+PROD00038,Nova Women 38,Apparel,Women,Pulse,3518.4,6386.05,Supplier B,Active,0.4490490992084309
+PROD00039,Nova Team Sports 39,Sports,Team Sports,Vertex,1440.13,2005.58,Supplier C,Active,0.2819383918866362
+PROD00040,Core Furniture 40,Home & Kitchen,Furniture,Vertex,1353.19,1613.16,Supplier A,Slow-moving,0.16115574400555432
+PROD00041,Prime Snacks 41,Groceries,Snacks,Prime,305.04,358.11,Supplier E,Active,0.14819468878277622
+PROD00042,Pulse Audio 42,Electronics,Audio,Core,2423.59,2823.77,Supplier C,Active,0.14171834108302017
+PROD00043,Pulse Accessories 43,Electronics,Accessories,Prime,3669.57,4611.42,Supplier B,Active,0.20424294468948825
+PROD00044,Core Snacks 44,Groceries,Snacks,NovaPro,3024.73,3323.82,Supplier C,Active,0.08998381380459837
+PROD00045,Aurora Fitness 45,Sports,Fitness,Prime,935.67,1407.6,Supplier A,Active,0.33527280477408355
+PROD00046,Pulse Fitness 46,Sports,Fitness,Zenith,1185.08,1449.07,Supplier A,Active,0.1821789147522204
+PROD00047,Prime Staples 47,Groceries,Staples,NovaPro,2115.0,2322.53,Supplier E,Active,0.08935514288297683
+PROD00048,Core Staples 48,Groceries,Staples,Core,2719.08,3184.24,Supplier C,Active,0.14608195362158627
+PROD00049,Nova Makeup 49,Beauty,Makeup,Core,3599.62,5325.12,Supplier E,Active,0.32403025659515655
+PROD00050,Pulse Mobiles 50,Electronics,Mobiles,Prime,4413.98,4883.51,Supplier A,Discontinued,0.09614600973480153
+PROD00051,NovaPro Fitness 51,Sports,Fitness,Nova,4497.75,5938.28,Supplier E,Active,0.24258371110826701
+PROD00052,Zenith Beverages 52,Groceries,Beverages,Pulse,1741.64,2019.26,Supplier B,Active,0.13748600972633535
+PROD00053,Prime Personal Care 53,Groceries,Personal Care,Zenith,2886.37,3138.97,Supplier B,Active,0.080472256823098
+PROD00054,Prime Laptops 54,Electronics,Laptops,Core,4813.07,5451.03,Supplier C,Active,0.11703476223759547
+PROD00055,Prime Team Sports 55,Sports,Team Sports,Prime,1882.89,2888.11,Supplier A,Slow-moving,0.34805461010834077
+PROD00056,Vertex Personal Care 56,Groceries,Personal Care,Zenith,4405.55,4704.21,Supplier A,Active,0.06348781198118278
+PROD00057,NovaPro Apparel 57,Sports,Apparel,Vertex,4915.35,6713.32,Supplier D,Active,0.26782128663612037
+PROD00058,Vertex Personal Care 58,Groceries,Personal Care,Prime,2872.5,3126.72,Supplier C,Slow-moving,0.08130564937058637
+PROD00059,Aurora Makeup 59,Beauty,Makeup,Vertex,3491.16,6055.57,Supplier D,Active,0.42347954032403223
+PROD00060,Pulse Haircare 60,Beauty,Haircare,Core,4116.22,6879.46,Supplier C,Active,0.40166524698159445
+PROD00061,NovaPro Snacks 61,Groceries,Snacks,Zenith,3825.7,4168.19,Supplier B,Discontinued,0.08216755954023204
+PROD00062,Nova Laptops 62,Electronics,Laptops,Zenith,3842.38,4582.03,Supplier B,Active,0.16142408495797708
+PROD00063,Prime Laptops 63,Electronics,Laptops,Aurora,4899.78,5352.64,Supplier C,Active,0.08460497997249966
+PROD00064,Prime Mobiles 64,Electronics,Mobiles,Prime,3178.77,3517.53,Supplier C,Slow-moving,0.09630621487236789
+PROD00065,Zenith Fragrance 65,Beauty,Fragrance,Prime,2418.09,3551.41,Supplier E,Active,0.3191183220185785
+PROD00066,Nova Staples 66,Groceries,Staples,Pulse,3203.91,3512.9,Supplier E,Active,0.08795866662871138
+PROD00067,Pulse Fitness 67,Sports,Fitness,Zenith,3171.79,4710.92,Supplier B,Active,0.32671537618978885
+PROD00068,Core Beverages 68,Groceries,Beverages,Prime,2442.83,2745.5,Supplier B,Active,0.110242214532872
+PROD00069,Zenith Decor 69,Home & Kitchen,Decor,Pulse,508.28,779.66,Supplier B,Slow-moving,0.34807480183669803
+PROD00070,Nova Haircare 70,Beauty,Haircare,NovaPro,53.84,109.37,Supplier E,Active,0.5077260674773704
+PROD00071,Aurora Outdoor 71,Sports,Outdoor,Nova,1879.04,2390.27,Supplier D,Slow-moving,0.21387960355943053
+PROD00072,Pulse Skincare 72,Beauty,Skincare,Zenith,3964.67,6046.82,Supplier A,Active,0.34433801568427697
+PROD00073,Pulse Men 73,Apparel,Men,Vertex,3420.54,5374.43,Supplier C,Discontinued,0.36355297212913745
+PROD00074,Aurora Personal Care 74,Groceries,Personal Care,Prime,2894.72,3391.54,Supplier E,Active,0.14648802608844363
+PROD00075,Vertex Fitness 75,Sports,Fitness,Nova,119.21,180.8,Supplier C,Active,0.3406526548672567
+PROD00076,NovaPro Accessories 76,Electronics,Accessories,Zenith,1891.36,2421.97,Supplier A,Discontinued,0.21908198697754305
+PROD00077,Aurora Women 77,Apparel,Women,Core,3866.27,6750.85,Supplier B,Active,0.427291378122755
+PROD00078,NovaPro Personal Care 78,Groceries,Personal Care,NovaPro,481.94,511.88,Supplier C,Discontinued,0.05849027115730249
+PROD00079,Prime Footwear 79,Apparel,Footwear,Vertex,3451.73,4853.68,Supplier B,Slow-moving,0.28884269255492745
+PROD00080,Nova Mobiles 80,Electronics,Mobiles,Vertex,2370.52,2580.5,Supplier A,Active,0.08137182716527805
+PROD00081,Nova Cookware 81,Home & Kitchen,Cookware,Aurora,3547.02,4540.79,Supplier A,Active,0.21885398796244707
+PROD00082,Vertex Fitness 82,Sports,Fitness,NovaPro,4376.07,6290.86,Supplier A,Discontinued,0.3043765081403815
+PROD00083,NovaPro Apparel 83,Sports,Apparel,Prime,3303.98,4621.56,Supplier E,Active,0.2850942106128667
+PROD00084,Vertex Outdoor 84,Sports,Outdoor,NovaPro,3283.2,3992.13,Supplier C,Slow-moving,0.17758189237324443
+PROD00085,NovaPro Laptops 85,Electronics,Laptops,Vertex,2333.79,2603.96,Supplier A,Discontinued,0.10375351387886145
+PROD00086,Pulse Skincare 86,Beauty,Skincare,Prime,3540.33,6099.04,Supplier E,Active,0.41952667960859413
+PROD00087,Pulse Makeup 87,Beauty,Makeup,Pulse,4615.13,8009.23,Supplier B,Slow-moving,0.4237735712421793
+PROD00088,Vertex Haircare 88,Beauty,Haircare,Vertex,4747.75,9194.84,Supplier C,Active,0.48365061273496873
+PROD00089,Aurora Haircare 89,Beauty,Haircare,Aurora,1428.59,2805.17,Supplier C,Discontinued,0.49072961709985496
+PROD00090,Core Staples 90,Groceries,Staples,Pulse,2807.41,2957.85,Supplier E,Discontinued,0.05086126747468603
+PROD00091,Core Skincare 91,Beauty,Skincare,Vertex,4669.26,7560.55,Supplier C,Active,0.38241794578436755
+PROD00092,Prime Snacks 92,Groceries,Snacks,Nova,3663.99,3992.81,Supplier D,Slow-moving,0.0823530295706533
+PROD00093,Pulse Makeup 93,Beauty,Makeup,Zenith,3482.46,6314.22,Supplier B,Slow-moving,0.44847344565124436
+PROD00094,Pulse Furniture 94,Home & Kitchen,Furniture,Prime,1971.31,2757.51,Supplier B,Active,0.2851122933371049
+PROD00095,Prime Decor 95,Home & Kitchen,Decor,NovaPro,951.99,1381.34,Supplier E,Slow-moving,0.3108213763447087
+PROD00096,Nova Skincare 96,Beauty,Skincare,Core,3507.18,6919.33,Supplier D,Active,0.49313300565228135
+PROD00097,Zenith Fitness 97,Sports,Fitness,Vertex,422.03,503.73,Supplier C,Active,0.1621900621364621
+PROD00098,Prime Apparel 98,Sports,Apparel,Aurora,1098.46,1433.97,Supplier E,Discontinued,0.23397281672559397
+PROD00099,Pulse Appliances 99,Home & Kitchen,Appliances,Zenith,480.3,645.08,Supplier B,Active,0.2554411855893843
+PROD00100,NovaPro Mobiles 100,Electronics,Mobiles,Pulse,58.63,70.19,Supplier E,Slow-moving,0.16469582561618457
+PROD00101,NovaPro Men 101,Apparel,Men,Aurora,2989.78,4761.19,Supplier A,Active,0.37205194499694394
+PROD00102,Nova Laptops 102,Electronics,Laptops,Zenith,1278.37,1635.35,Supplier E,Active,0.21828966276332287
+PROD00103,Vertex Makeup 103,Beauty,Makeup,NovaPro,4083.32,7399.74,Supplier A,Slow-moving,0.44818061175122365
+PROD00104,Nova Decor 104,Home & Kitchen,Decor,NovaPro,3622.99,4990.89,Supplier C,Active,0.2740793726169081
+PROD00105,Prime Snacks 105,Groceries,Snacks,Aurora,1837.76,1985.65,Supplier B,Discontinued,0.07447938962052733
+PROD00106,Prime Men 106,Apparel,Men,Aurora,3877.34,5440.69,Supplier C,Discontinued,0.2873440684913126
+PROD00107,Aurora Makeup 107,Beauty,Makeup,Nova,1111.07,1732.78,Supplier D,Active,0.35879338404182876
+PROD00108,Zenith Audio 108,Electronics,Audio,Nova,1842.46,2051.37,Supplier C,Discontinued,0.10183925864178567
+PROD00109,Pulse Skincare 109,Beauty,Skincare,Vertex,3099.86,5774.55,Supplier E,Active,0.46318587595570215
+PROD00110,Zenith Personal Care 110,Groceries,Personal Care,Pulse,1984.41,2166.75,Supplier E,Active,0.08415368639667702
+PROD00111,Prime Men 111,Apparel,Men,Prime,4976.39,7491.3,Supplier A,Active,0.3357107578123957
+PROD00112,Pulse Kids 112,Apparel,Kids,Aurora,655.71,1175.38,Supplier B,Slow-moving,0.4421293539110756
+PROD00113,Zenith Decor 113,Home & Kitchen,Decor,Prime,1648.29,1946.21,Supplier E,Active,0.15307700607848077
+PROD00114,Nova Team Sports 114,Sports,Team Sports,Aurora,1011.38,1332.0,Supplier D,Discontinued,0.2407057057057057
+PROD00115,Pulse Women 115,Apparel,Women,Aurora,4026.4,5674.63,Supplier C,Discontinued,0.2904559416208634
+PROD00116,NovaPro Audio 116,Electronics,Audio,Aurora,4930.41,5510.56,Supplier D,Active,0.10527968119392593
+PROD00117,Pulse Beverages 117,Groceries,Beverages,Core,1920.48,2107.22,Supplier D,Discontinued,0.08861912852004053
+PROD00118,Core Audio 118,Electronics,Audio,Nova,3929.94,4525.65,Supplier B,Discontinued,0.1316297106492989
+PROD00119,Prime Snacks 119,Groceries,Snacks,Aurora,278.33,321.03,Supplier A,Active,0.13300937607077218
+PROD00120,Prime Outdoor 120,Sports,Outdoor,Pulse,2354.18,2899.57,Supplier D,Discontinued,0.18809340695344492
+PROD00121,Aurora Staples 121,Groceries,Staples,Core,4941.86,5724.69,Supplier D,Active,0.13674626923029892
+PROD00122,Aurora Fragrance 122,Beauty,Fragrance,Vertex,3336.64,5052.56,Supplier D,Active,0.3396139778646865
+PROD00123,Zenith Snacks 123,Groceries,Snacks,Vertex,1083.38,1236.12,Supplier C,Slow-moving,0.12356405526971474
+PROD00124,Pulse Beverages 124,Groceries,Beverages,Core,4909.69,5583.59,Supplier E,Slow-moving,0.12069295918933885
+PROD00125,Vertex Accessories 125,Electronics,Accessories,Core,1289.33,1603.8,Supplier E,Active,0.19607806459658314
+PROD00126,Prime Appliances 126,Home & Kitchen,Appliances,Zenith,3990.63,5589.21,Supplier B,Slow-moving,0.2860117977317009
+PROD00127,Nova Personal Care 127,Groceries,Personal Care,Nova,4750.11,5194.46,Supplier D,Slow-moving,0.08554305933629297
+PROD00128,Prime Women 128,Apparel,Women,Aurora,474.96,728.03,Supplier A,Active,0.3476093018144857
+PROD00129,Aurora Audio 129,Electronics,Audio,Nova,3534.64,4028.51,Supplier C,Slow-moving,0.1225937133083945
+PROD00130,NovaPro Fitness 130,Sports,Fitness,Aurora,638.25,942.17,Supplier D,Active,0.3225744823121092
+PROD00131,Prime Furniture 131,Home & Kitchen,Furniture,Core,516.09,651.72,Supplier A,Slow-moving,0.20811084514822314
+PROD00132,Nova Kids 132,Apparel,Kids,Prime,2478.99,3381.74,Supplier B,Slow-moving,0.2669483756882552
+PROD00133,Core Outdoor 133,Sports,Outdoor,Prime,649.8,906.27,Supplier B,Active,0.28299513390049325
+PROD00134,Nova Snacks 134,Groceries,Snacks,Nova,3296.24,3688.43,Supplier B,Active,0.10632979343514723
+PROD00135,Aurora Appliances 135,Home & Kitchen,Appliances,Prime,2288.19,3257.49,Supplier A,Discontinued,0.29756039158984365
+PROD00136,Nova Fragrance 136,Beauty,Fragrance,Prime,910.69,1452.35,Supplier A,Discontinued,0.37295417771198397
+PROD00137,Pulse Furniture 137,Home & Kitchen,Furniture,Vertex,1302.1,1665.93,Supplier E,Discontinued,0.21839453038242912
+PROD00138,Aurora Accessories 138,Electronics,Accessories,Pulse,3616.55,4447.26,Supplier E,Active,0.186791417636927
+PROD00139,NovaPro Audio 139,Electronics,Audio,Core,1874.14,2183.48,Supplier B,Active,0.1416729257881913
+PROD00140,Vertex Staples 140,Groceries,Staples,Zenith,541.67,594.69,Supplier A,Discontinued,0.08915569456355427
+PROD00141,NovaPro Footwear 141,Apparel,Footwear,Zenith,1140.07,1565.2,Supplier C,Active,0.27161385126501414
+PROD00142,Aurora Men 142,Apparel,Men,Aurora,1832.26,3214.33,Supplier C,Discontinued,0.4299714092828054
+PROD00143,Pulse Fragrance 143,Beauty,Fragrance,Pulse,2800.5,5122.89,Supplier C,Active,0.4533359100039236
+PROD00144,Aurora Fitness 144,Sports,Fitness,Zenith,4063.44,5033.26,Supplier C,Active,0.19268227749013564
+PROD00145,Nova Laptops 145,Electronics,Laptops,Vertex,4466.98,5098.49,Supplier C,Active,0.1238621631110388
+PROD00146,Core Laptops 146,Electronics,Laptops,NovaPro,3277.0,3895.65,Supplier A,Discontinued,0.1588053341547624
+PROD00147,Prime Cookware 147,Home & Kitchen,Cookware,NovaPro,1921.54,2515.84,Supplier C,Active,0.23622328923937935
+PROD00148,Pulse Kids 148,Apparel,Kids,Vertex,1117.52,1752.85,Supplier C,Active,0.36245542972872746
+PROD00149,Core Women 149,Apparel,Women,Core,3344.13,5447.65,Supplier D,Active,0.38613347039549156
+PROD00150,Pulse Personal Care 150,Groceries,Personal Care,Core,1352.58,1574.78,Supplier B,Discontinued,0.14109907415639014
+PROD00151,Vertex Haircare 151,Beauty,Haircare,Prime,4394.82,8308.48,Supplier C,Slow-moving,0.47104404175011555
+PROD00152,Vertex Personal Care 152,Groceries,Personal Care,Zenith,383.45,407.52,Supplier B,Discontinued,0.05906458578720061
+PROD00153,NovaPro Women 153,Apparel,Women,Zenith,2065.85,3057.85,Supplier C,Active,0.3244109423287604
+PROD00154,Nova Makeup 154,Beauty,Makeup,Core,1417.37,2118.59,Supplier C,Active,0.33098428671899716
+PROD00155,Pulse Fitness 155,Sports,Fitness,Core,2467.12,3245.89,Supplier B,Active,0.2399249512460373
+PROD00156,Aurora Audio 156,Electronics,Audio,NovaPro,2968.41,3574.61,Supplier D,Discontinued,0.16958493374102357
+PROD00157,Pulse Fragrance 157,Beauty,Fragrance,Zenith,4786.75,8715.81,Supplier D,Active,0.45079688520057226
+PROD00158,Zenith Team Sports 158,Sports,Team Sports,NovaPro,419.89,575.87,Supplier C,Discontinued,0.270859742650251
+PROD00159,Zenith Decor 159,Home & Kitchen,Decor,Nova,4035.34,4813.97,Supplier E,Discontinued,0.16174384136170356
+PROD00160,Pulse Snacks 160,Groceries,Snacks,Nova,3213.86,3530.34,Supplier B,Active,0.089645756499374
+PROD00161,Prime Team Sports 161,Sports,Team Sports,Core,4389.85,6320.94,Supplier A,Slow-moving,0.3055067758909275
+PROD00162,Core Laptops 162,Electronics,Laptops,Zenith,4199.46,5215.09,Supplier A,Active,0.19474831690344752
+PROD00163,Vertex Fragrance 163,Beauty,Fragrance,Zenith,2857.73,4688.43,Supplier B,Slow-moving,0.3904718637155722
+PROD00164,Core Laptops 164,Electronics,Laptops,Prime,388.84,441.96,Supplier E,Active,0.1201918725676532
+PROD00165,Nova Decor 165,Home & Kitchen,Decor,Vertex,1051.05,1489.57,Supplier D,Active,0.29439368408332606
+PROD00166,Aurora Audio 166,Electronics,Audio,Zenith,4098.27,4576.73,Supplier D,Slow-moving,0.10454188907800967
+PROD00167,Nova Fitness 167,Sports,Fitness,Aurora,110.23,151.72,Supplier C,Discontinued,0.2734642762984445
+PROD00168,Nova Laptops 168,Electronics,Laptops,Zenith,4060.36,4882.76,Supplier D,Discontinued,0.16842933095216642
+PROD00169,Prime Snacks 169,Groceries,Snacks,Zenith,3489.9,3723.72,Supplier B,Slow-moving,0.06279204666301433
+PROD00170,Prime Snacks 170,Groceries,Snacks,Pulse,1264.49,1473.93,Supplier A,Discontinued,0.14209630036704596
+PROD00171,Nova Decor 171,Home & Kitchen,Decor,Pulse,3917.53,5136.22,Supplier E,Active,0.23727371491096566
+PROD00172,Aurora Skincare 172,Beauty,Skincare,Vertex,3349.62,6353.11,Supplier C,Active,0.4727590109410981
+PROD00173,Aurora Team Sports 173,Sports,Team Sports,Nova,2225.84,2690.98,Supplier D,Active,0.17285152620978225
+PROD00174,Nova Fitness 174,Sports,Fitness,Zenith,667.8,958.31,Supplier E,Slow-moving,0.30314825056610073
+PROD00175,NovaPro Footwear 175,Apparel,Footwear,Nova,3349.56,5122.56,Supplier A,Active,0.3461160044977512
+PROD00176,Core Mobiles 176,Electronics,Mobiles,Nova,4988.86,5445.55,Supplier E,Discontinued,0.08386480704428395
+PROD00177,Pulse Outdoor 177,Sports,Outdoor,Pulse,3727.52,5731.93,Supplier C,Slow-moving,0.34969198856231676
+PROD00178,Core Fitness 178,Sports,Fitness,Nova,4501.57,6646.35,Supplier B,Discontinued,0.3227004295590814
+PROD00179,NovaPro Team Sports 179,Sports,Team Sports,Aurora,1162.81,1717.0,Supplier D,Slow-moving,0.32276645311589985
+PROD00180,Vertex Cookware 180,Home & Kitchen,Cookware,Core,2400.41,3505.65,Supplier B,Active,0.3152739149658409
+PROD00181,Nova Appliances 181,Home & Kitchen,Appliances,Zenith,2654.5,3897.61,Supplier D,Active,0.3189416078058092
+PROD00182,Aurora Outdoor 182,Sports,Outdoor,Nova,4427.73,5239.14,Supplier A,Active,0.15487465500063002
+PROD00183,Core Footwear 183,Apparel,Footwear,Zenith,222.12,318.29,Supplier A,Discontinued,0.30214584184234505
+PROD00184,Nova Team Sports 184,Sports,Team Sports,Pulse,1999.74,2763.95,Supplier B,Active,0.27649197706181367
+PROD00185,Zenith Furniture 185,Home & Kitchen,Furniture,NovaPro,4202.62,5255.25,Supplier E,Slow-moving,0.20030065172922318
+PROD00186,Zenith Skincare 186,Beauty,Skincare,Vertex,2421.06,4294.68,Supplier E,Slow-moving,0.43626533292352404
+PROD00187,Zenith Haircare 187,Beauty,Haircare,Core,897.75,1470.59,Supplier A,Discontinued,0.3895307325631209
+PROD00188,Aurora Staples 188,Groceries,Staples,Prime,4089.01,4545.52,Supplier C,Active,0.10043075379714536
+PROD00189,Aurora Outdoor 189,Sports,Outdoor,Nova,566.72,680.76,Supplier A,Discontinued,0.16751865562018914
+PROD00190,Zenith Beverages 190,Groceries,Beverages,Aurora,837.96,927.52,Supplier E,Discontinued,0.0965585647748835
+PROD00191,Nova Makeup 191,Beauty,Makeup,Zenith,1214.34,1957.29,Supplier E,Active,0.379580951213157
+PROD00192,Vertex Haircare 192,Beauty,Haircare,Pulse,1776.72,2622.08,Supplier E,Active,0.32240053697827675
+PROD00193,NovaPro Mobiles 193,Electronics,Mobiles,Zenith,777.23,900.92,Supplier A,Slow-moving,0.13729298938862491
+PROD00194,Nova Beverages 194,Groceries,Beverages,NovaPro,3637.24,4072.47,Supplier B,Active,0.10687125994789404
+PROD00195,Prime Beverages 195,Groceries,Beverages,Prime,680.95,747.71,Supplier E,Active,0.08928595311016302
+PROD00196,Vertex Team Sports 196,Sports,Team Sports,Aurora,4832.53,7077.91,Supplier E,Discontinued,0.3172377156533497
+PROD00197,Zenith Team Sports 197,Sports,Team Sports,NovaPro,3323.08,4634.32,Supplier A,Slow-moving,0.28294118662500645
+PROD00198,Prime Audio 198,Electronics,Audio,Aurora,140.04,158.0,Supplier C,Slow-moving,0.11367088607594941
+PROD00199,Zenith Staples 199,Groceries,Staples,NovaPro,1064.6,1251.14,Supplier D,Active,0.1490960244257239
+PROD00200,Aurora Team Sports 200,Sports,Team Sports,Nova,2033.92,2607.81,Supplier C,Active,0.2200658790325982
+PROD00201,Pulse Audio 201,Electronics,Audio,Pulse,4286.86,5073.59,Supplier A,Active,0.15506377141235309
+PROD00202,Zenith Apparel 202,Sports,Apparel,Vertex,3401.16,4888.74,Supplier C,Slow-moving,0.3042869941948232
+PROD00203,Nova Mobiles 203,Electronics,Mobiles,Prime,4820.56,5958.71,Supplier B,Active,0.19100610702652077
+PROD00204,Prime Makeup 204,Beauty,Makeup,Nova,1438.74,2724.55,Supplier B,Active,0.47193481492356537
+PROD00205,Vertex Fitness 205,Sports,Fitness,NovaPro,2854.56,3963.01,Supplier B,Discontinued,0.27969901665653135
+PROD00206,Prime Fitness 206,Sports,Fitness,Prime,1996.64,2703.79,Supplier A,Active,0.2615402823444128
+PROD00207,Zenith Fitness 207,Sports,Fitness,Nova,3672.77,5414.03,Supplier E,Active,0.32161993930584054
+PROD00208,Zenith Audio 208,Electronics,Audio,Prime,4833.43,6100.24,Supplier D,Active,0.2076656000419655
+PROD00209,Pulse Staples 209,Groceries,Staples,Vertex,2558.43,2767.37,Supplier C,Slow-moving,0.07550128822672793
+PROD00210,Prime Footwear 210,Apparel,Footwear,Core,496.19,836.45,Supplier C,Slow-moving,0.4067906031442406
+PROD00211,NovaPro Snacks 211,Groceries,Snacks,Vertex,2498.03,2695.05,Supplier A,Active,0.07310439509471066
+PROD00212,Pulse Beverages 212,Groceries,Beverages,Pulse,4319.88,4764.64,Supplier A,Active,0.09334598206790024
+PROD00213,Prime Fragrance 213,Beauty,Fragrance,Pulse,1326.07,2201.66,Supplier D,Active,0.39769537530772237
+PROD00214,Nova Cookware 214,Home & Kitchen,Cookware,Vertex,2862.64,3523.96,Supplier B,Active,0.1876638781370958
+PROD00215,Core Laptops 215,Electronics,Laptops,NovaPro,3989.53,4763.57,Supplier C,Active,0.16249157669562944
+PROD00216,Aurora Kids 216,Apparel,Kids,Zenith,2664.66,3677.28,Supplier D,Active,0.2753720140973764
+PROD00217,NovaPro Outdoor 217,Sports,Outdoor,Prime,301.26,355.6,Supplier B,Discontinued,0.1528121484814399
+PROD00218,Pulse Skincare 218,Beauty,Skincare,Zenith,444.52,867.11,Supplier E,Discontinued,0.48735454555938695
+PROD00219,Vertex Personal Care 219,Groceries,Personal Care,Vertex,3055.38,3413.74,Supplier D,Active,0.10497577437063153
+PROD00220,Core Men 220,Apparel,Men,Vertex,1823.49,3099.12,Supplier E,Slow-moving,0.4116103926275846
+PROD00221,Pulse Furniture 221,Home & Kitchen,Furniture,Core,3509.11,4134.48,Supplier D,Active,0.15125723186470838
+PROD00222,Aurora Fragrance 222,Beauty,Fragrance,Aurora,2701.77,3964.35,Supplier B,Active,0.31848348405161
+PROD00223,Core Fragrance 223,Beauty,Fragrance,Core,4909.97,7244.5,Supplier B,Discontinued,0.32224860238801845
+PROD00224,NovaPro Outdoor 224,Sports,Outdoor,Core,4868.15,7074.16,Supplier A,Active,0.31184055774819913
+PROD00225,Zenith Beverages 225,Groceries,Beverages,Nova,436.99,480.66,Supplier A,Discontinued,0.09085424208380147
+PROD00226,NovaPro Kids 226,Apparel,Kids,Aurora,2989.44,4213.92,Supplier B,Active,0.2905797926870942
+PROD00227,Vertex Cookware 227,Home & Kitchen,Cookware,Pulse,1740.89,2361.99,Supplier D,Active,0.26295623605519064
+PROD00228,Zenith Kids 228,Apparel,Kids,Core,4691.77,7494.93,Supplier D,Active,0.37400749573378267
+PROD00229,Aurora Footwear 229,Apparel,Footwear,Vertex,4456.06,7360.47,Supplier B,Discontinued,0.39459572554470024
+PROD00230,Nova Personal Care 230,Groceries,Personal Care,Prime,4902.7,5603.14,Supplier A,Active,0.12500847738946386
+PROD00231,Nova Accessories 231,Electronics,Accessories,Aurora,2644.72,3029.62,Supplier E,Active,0.1270456360863739
+PROD00232,Vertex Personal Care 232,Groceries,Personal Care,Aurora,3768.62,4094.8,Supplier B,Active,0.07965712611116545
+PROD00233,Vertex Snacks 233,Groceries,Snacks,Aurora,3292.76,3672.42,Supplier A,Discontinued,0.10338142151496829
+PROD00234,Core Audio 234,Electronics,Audio,Aurora,2961.23,3663.79,Supplier B,Active,0.19175771537124126
+PROD00235,Aurora Staples 235,Groceries,Staples,Nova,3184.22,3574.92,Supplier A,Active,0.1092891589182416
+PROD00236,Vertex Fitness 236,Sports,Fitness,Aurora,690.68,862.27,Supplier A,Active,0.19899799366787668
+PROD00237,Prime Fitness 237,Sports,Fitness,NovaPro,2342.5,3292.96,Supplier A,Active,0.2886339342111656
+PROD00238,Aurora Men 238,Apparel,Men,Vertex,2560.09,4318.97,Supplier B,Active,0.4072452459729982
+PROD00239,Nova Staples 239,Groceries,Staples,Vertex,1246.63,1436.84,Supplier C,Slow-moving,0.13238078004509884
+PROD00240,Prime Furniture 240,Home & Kitchen,Furniture,Zenith,3753.17,4829.69,Supplier B,Slow-moving,0.22289629355093177
+PROD00241,Vertex Accessories 241,Electronics,Accessories,NovaPro,4110.63,4538.65,Supplier C,Active,0.09430557544644323
+PROD00242,Nova Apparel 242,Sports,Apparel,Zenith,293.84,423.41,Supplier C,Active,0.30601544602158676
+PROD00243,NovaPro Footwear 243,Apparel,Footwear,Zenith,2140.18,3764.18,Supplier C,Active,0.4314352661137353
+PROD00244,Prime Makeup 244,Beauty,Makeup,Core,224.42,459.69,Supplier E,Active,0.5118014313994214
+PROD00245,Aurora Furniture 245,Home & Kitchen,Furniture,Zenith,4049.62,4946.76,Supplier E,Discontinued,0.18135911182268805
+PROD00246,Aurora Laptops 246,Electronics,Laptops,Core,4701.09,5352.54,Supplier D,Discontinued,0.12170857200506673
+PROD00247,Zenith Laptops 247,Electronics,Laptops,NovaPro,917.31,1095.53,Supplier A,Slow-moving,0.16267925113871828
+PROD00248,NovaPro Personal Care 248,Groceries,Personal Care,Core,238.81,254.15,Supplier A,Discontinued,0.060358056265984665
+PROD00249,Vertex Men 249,Apparel,Men,Pulse,1380.5,2148.47,Supplier E,Active,0.357449720033326
+PROD00250,Vertex Personal Care 250,Groceries,Personal Care,Zenith,2257.02,2597.25,Supplier B,Active,0.13099624602945423

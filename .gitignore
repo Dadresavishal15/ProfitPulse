@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data: commit processed/ for Streamlit Cloud deployment
+data/raw/*.csv
+data/sample/*.parquet
+
+# Excel / reports generated
+*.xlsx~
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Power BI temp
+*.pbix~

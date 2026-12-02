@@ -1,0 +1,151 @@
+campaign_id,campaign_name,campaign_type,marketing_channel,campaign_start,campaign_end,marketing_spend,impressions,clicks,conversions,campaign_region,duration_days
+CAMP0001,Retention Campaign 1,Discount,Influencer,2025-05-13,2025-07-05,67769.88,174601,3757,214,National,53
+CAMP0002,Acquisition Campaign 2,Retention,Influencer,2025-04-03,2025-05-09,90895.87,188560,10353,697,Mumbai,36
+CAMP0003,Brand Awareness Campaign 3,Product Launch,TV,2025-04-15,2025-06-13,56587.5,109234,4155,200,Chennai,59
+CAMP0004,Retention Campaign 4,Discount,SMS,2024-10-11,2024-12-03,171147.59,141996,1283,16,Delhi,53
+CAMP0005,Brand Awareness Campaign 5,Product Launch,Email,2024-08-25,2024-10-08,144983.9,61417,2837,14,Hyderabad,44
+CAMP0006,Discount Campaign 6,Discount,Google Ads,2025-04-04,2025-05-03,117927.96,110020,1113,60,Pune,29
+CAMP0007,Discount Campaign 7,Acquisition,Email,2024-03-22,2024-04-06,175722.96,31940,1098,34,Delhi,15
+CAMP0008,Acquisition Campaign 8,Acquisition,SMS,2025-09-16,2025-11-01,89465.02,344252,18548,1391,Chennai,46
+CAMP0009,Brand Awareness Campaign 9,Product Launch,SMS,2024-04-27,2024-06-11,82523.93,463593,7235,65,Pune,45
+CAMP0010,Discount Campaign 10,Product Launch,TV,2024-09-20,2024-10-20,97666.63,388134,3974,75,Pune,30
+CAMP0011,Acquisition Campaign 11,Acquisition,SMS,2024-09-03,2024-10-08,121627.9,307666,8123,478,Pune,35
+CAMP0012,Acquisition Campaign 12,Product Launch,Email,2025-08-10,2025-09-11,20531.82,207950,2581,167,Bengaluru,32
+CAMP0013,Product Launch Campaign 13,Acquisition,SMS,2024-03-10,2024-04-28,123465.64,474667,4386,291,National,49
+CAMP0014,Product Launch Campaign 14,Discount,TV,2024-09-11,2024-10-30,79702.97,409656,6640,138,National,49
+CAMP0015,Brand Awareness Campaign 15,Retention,Influencer,2024-04-21,2024-06-20,175596.33,123829,1481,62,Bengaluru,60
+CAMP0016,Product Launch Campaign 16,Product Launch,TV,2024-06-23,2024-08-19,13563.46,379716,13227,658,Hyderabad,57
+CAMP0017,Retention Campaign 17,Acquisition,TV,2024-06-02,2024-07-29,174216.72,357150,10818,666,Hyderabad,57
+CAMP0018,Retention Campaign 18,Acquisition,Meta Ads,2025-02-27,2025-04-21,194875.07,235758,1429,9,National,53
+CAMP0019,Acquisition Campaign 19,Acquisition,Google Ads,2025-07-11,2025-08-03,65961.59,283624,4104,61,Pune,23
+CAMP0020,Product Launch Campaign 20,Discount,Meta Ads,2024-09-28,2024-11-26,10889.85,231726,2570,129,Pune,59
+CAMP0021,Brand Awareness Campaign 21,Discount,Influencer,2024-11-19,2025-01-06,17154.9,380729,18667,515,National,48
+CAMP0022,Acquisition Campaign 22,Discount,SMS,2024-05-10,2024-05-31,120739.96,436761,3136,242,Chennai,21
+CAMP0023,Acquisition Campaign 23,Product Launch,Meta Ads,2025-08-03,2025-09-28,61791.05,218571,12088,434,Delhi,56
+CAMP0024,Acquisition Campaign 24,Product Launch,Meta Ads,2025-03-04,2025-04-27,103373.95,58008,877,49,Delhi,54
+CAMP0025,Acquisition Campaign 25,Discount,SMS,2024-11-02,2024-11-28,82306.91,178447,8730,203,Mumbai,26
+CAMP0026,Discount Campaign 26,Brand Awareness,Meta Ads,2024-08-27,2024-10-23,74653.51,378093,7471,596,Pune,57
+CAMP0027,Product Launch Campaign 27,Discount,Google Ads,2024-05-05,2024-06-19,154960.46,313096,2220,42,Delhi,45
+CAMP0028,Brand Awareness Campaign 28,Acquisition,TV,2024-08-29,2024-09-21,150715.2,420214,14210,383,Hyderabad,23
+CAMP0029,Retention Campaign 29,Product Launch,SMS,2024-10-31,2024-12-07,7770.22,92844,2699,120,Mumbai,37
+CAMP0030,Discount Campaign 30,Retention,Google Ads,2024-11-02,2024-11-29,154422.86,53905,2151,66,Delhi,27
+CAMP0031,Retention Campaign 31,Brand Awareness,Email,2024-01-15,2024-02-29,106721.96,166183,6935,327,Chennai,45
+CAMP0032,Product Launch Campaign 32,Acquisition,TV,2024-01-04,2024-02-14,52824.15,410375,17500,263,National,41
+CAMP0033,Retention Campaign 33,Product Launch,TV,2024-03-07,2024-04-23,25051.38,42466,1491,66,Hyderabad,47
+CAMP0034,Acquisition Campaign 34,Acquisition,Google Ads,2025-08-27,2025-09-28,156915.45,444392,25762,817,Bengaluru,32
+CAMP0035,Product Launch Campaign 35,Brand Awareness,Meta Ads,2025-09-28,2025-11-14,198984.13,302322,6827,66,Bengaluru,47
+CAMP0036,Retention Campaign 36,Acquisition,Influencer,2025-04-07,2025-04-24,189519.02,344100,15739,722,Pune,17
+CAMP0037,Discount Campaign 37,Acquisition,SMS,2024-07-03,2024-08-06,159698.04,28379,1505,76,Bengaluru,34
+CAMP0038,Discount Campaign 38,Retention,Influencer,2024-11-02,2024-12-06,160787.4,264997,7184,558,Mumbai,34
+CAMP0039,Product Launch Campaign 39,Acquisition,Email,2025-03-12,2025-05-02,157302.32,466053,25309,1985,Bengaluru,51
+CAMP0040,Retention Campaign 40,Product Launch,Google Ads,2024-11-03,2024-12-14,92968.41,209802,8055,428,Chennai,41
+CAMP0041,Product Launch Campaign 41,Brand Awareness,Google Ads,2025-03-04,2025-04-07,9604.71,139762,3349,161,Delhi,34
+CAMP0042,Product Launch Campaign 42,Brand Awareness,Email,2025-07-13,2025-08-11,155325.94,164818,9136,402,National,29
+CAMP0043,Product Launch Campaign 43,Product Launch,Influencer,2025-05-05,2025-05-23,55842.37,115380,1318,63,Delhi,18
+CAMP0044,Product Launch Campaign 44,Discount,Influencer,2024-12-15,2025-01-19,145431.1,214943,6161,165,Mumbai,35
+CAMP0045,Brand Awareness Campaign 45,Product Launch,TV,2025-02-25,2025-04-08,185587.14,177864,9768,628,Pune,42
+CAMP0046,Product Launch Campaign 46,Retention,TV,2024-06-07,2024-07-29,44612.15,353510,7493,196,Delhi,52
+CAMP0047,Acquisition Campaign 47,Discount,Meta Ads,2024-03-24,2024-05-07,199797.17,448492,24347,944,Bengaluru,44
+CAMP0048,Discount Campaign 48,Retention,SMS,2024-01-19,2024-03-06,104467.56,463442,17323,550,Bengaluru,47
+CAMP0049,Brand Awareness Campaign 49,Brand Awareness,Influencer,2025-09-13,2025-09-28,158546.08,170689,1868,51,Pune,15
+CAMP0050,Discount Campaign 50,Brand Awareness,Email,2024-04-25,2024-06-16,180239.76,342007,5773,127,Hyderabad,52
+CAMP0051,Retention Campaign 51,Brand Awareness,Influencer,2024-06-25,2024-07-21,109243.29,413068,10199,183,Bengaluru,26
+CAMP0052,Retention Campaign 52,Product Launch,Influencer,2024-05-02,2024-05-20,66645.29,380162,21034,613,National,18
+CAMP0053,Brand Awareness Campaign 53,Acquisition,Email,2025-02-18,2025-03-06,186730.14,235256,10393,608,Bengaluru,16
+CAMP0054,Acquisition Campaign 54,Brand Awareness,Email,2025-05-11,2025-06-02,116459.02,114057,5501,47,Mumbai,22
+CAMP0055,Acquisition Campaign 55,Discount,SMS,2024-02-28,2024-03-19,71746.18,311150,13383,136,National,20
+CAMP0056,Product Launch Campaign 56,Product Launch,Email,2024-03-04,2024-04-27,92373.29,461839,13918,688,Pune,54
+CAMP0057,Brand Awareness Campaign 57,Product Launch,SMS,2024-02-20,2024-03-13,116522.46,427044,15818,480,National,22
+CAMP0058,Discount Campaign 58,Retention,TV,2025-05-08,2025-07-03,77775.0,78436,3490,80,Bengaluru,56
+CAMP0059,Acquisition Campaign 59,Product Launch,Influencer,2025-03-08,2025-03-29,86513.82,50023,2697,57,Delhi,21
+CAMP0060,Discount Campaign 60,Product Launch,SMS,2024-04-10,2024-05-13,145407.14,443152,14462,668,National,33
+CAMP0061,Retention Campaign 61,Acquisition,Email,2025-02-14,2025-04-06,16700.29,367836,8648,344,Pune,51
+CAMP0062,Retention Campaign 62,Discount,Influencer,2024-07-07,2024-08-06,50174.11,256318,2269,20,Chennai,30
+CAMP0063,Acquisition Campaign 63,Discount,TV,2025-08-05,2025-08-20,89111.29,109234,1180,57,National,15
+CAMP0064,Acquisition Campaign 64,Brand Awareness,Meta Ads,2024-05-06,2024-05-23,88573.9,162386,6727,354,National,17
+CAMP0065,Retention Campaign 65,Product Launch,SMS,2025-01-08,2025-02-13,47864.01,168283,6947,105,Mumbai,36
+CAMP0066,Brand Awareness Campaign 66,Brand Awareness,Influencer,2025-04-20,2025-05-24,169916.93,318130,18571,706,Delhi,34
+CAMP0067,Brand Awareness Campaign 67,Brand Awareness,Influencer,2024-07-09,2024-08-02,192855.63,54990,2117,169,Bengaluru,24
+CAMP0068,Product Launch Campaign 68,Brand Awareness,Influencer,2025-03-12,2025-04-10,161830.12,234594,13583,220,National,29
+CAMP0069,Acquisition Campaign 69,Acquisition,Influencer,2025-03-04,2025-04-06,139724.12,256323,13328,748,Bengaluru,33
+CAMP0070,Retention Campaign 70,Retention,Email,2024-06-21,2024-07-11,23290.71,146233,1593,92,Pune,20
+CAMP0071,Brand Awareness Campaign 71,Discount,Influencer,2025-08-23,2025-09-29,8608.49,202206,6861,55,Bengaluru,37
+CAMP0072,Discount Campaign 72,Discount,Influencer,2025-08-01,2025-09-13,29062.6,222899,2520,150,Hyderabad,43
+CAMP0073,Acquisition Campaign 73,Discount,Google Ads,2025-09-29,2025-10-31,175597.0,400151,4392,108,Bengaluru,32
+CAMP0074,Discount Campaign 74,Discount,Email,2025-07-25,2025-09-20,80950.02,261255,13254,734,Hyderabad,57
+CAMP0075,Product Launch Campaign 75,Acquisition,TV,2024-04-17,2024-05-08,30339.51,56462,1207,74,Mumbai,21
+CAMP0076,Brand Awareness Campaign 76,Discount,Email,2024-02-25,2024-04-05,104631.88,154695,5039,188,National,40
+CAMP0077,Discount Campaign 77,Brand Awareness,Meta Ads,2025-04-29,2025-05-20,177445.23,192898,6241,461,National,21
+CAMP0078,Acquisition Campaign 78,Discount,Meta Ads,2024-06-01,2024-06-16,71028.39,344031,2152,110,Mumbai,15
+CAMP0079,Acquisition Campaign 79,Brand Awareness,Google Ads,2025-02-09,2025-03-26,121625.84,264181,5303,296,Pune,45
+CAMP0080,Retention Campaign 80,Acquisition,TV,2025-04-28,2025-06-11,198795.18,486124,9050,427,Delhi,44
+CAMP0081,Brand Awareness Campaign 81,Retention,Email,2024-02-06,2024-03-22,190440.45,358629,20576,1035,Chennai,45
+CAMP0082,Acquisition Campaign 82,Brand Awareness,Google Ads,2025-06-19,2025-07-28,16741.43,493059,6192,200,Hyderabad,39
+CAMP0083,Retention Campaign 83,Discount,Google Ads,2025-08-28,2025-09-23,164127.46,298377,6243,97,Pune,26
+CAMP0084,Brand Awareness Campaign 84,Brand Awareness,SMS,2025-09-02,2025-10-29,56917.13,122769,5103,137,Delhi,57
+CAMP0085,Retention Campaign 85,Retention,Google Ads,2024-09-17,2024-10-02,158007.79,365250,17968,542,Chennai,15
+CAMP0086,Product Launch Campaign 86,Discount,Email,2024-05-15,2024-06-06,80299.77,439946,20730,278,Delhi,22
+CAMP0087,Brand Awareness Campaign 87,Retention,Google Ads,2025-06-14,2025-06-30,18401.1,341504,17418,977,National,16
+CAMP0088,Discount Campaign 88,Discount,Email,2024-12-16,2025-02-14,53462.86,264910,2758,174,National,60
+CAMP0089,Discount Campaign 89,Brand Awareness,Email,2024-12-22,2025-02-13,151699.98,28625,359,8,National,53
+CAMP0090,Discount Campaign 90,Product Launch,Meta Ads,2025-08-03,2025-09-23,117005.61,178592,9173,304,Chennai,51
+CAMP0091,Acquisition Campaign 91,Acquisition,Google Ads,2024-07-30,2024-08-26,178638.4,40283,1991,15,Mumbai,27
+CAMP0092,Retention Campaign 92,Retention,SMS,2025-09-28,2025-10-27,199153.07,165267,7888,396,Chennai,29
+CAMP0093,Retention Campaign 93,Brand Awareness,Influencer,2025-08-28,2025-10-06,114750.62,400447,5932,458,Hyderabad,39
+CAMP0094,Acquisition Campaign 94,Product Launch,Influencer,2025-08-16,2025-09-28,195893.01,471286,12345,116,Chennai,43
+CAMP0095,Acquisition Campaign 95,Discount,SMS,2024-02-19,2024-04-19,92416.84,132809,3169,65,National,60
+CAMP0096,Acquisition Campaign 96,Product Launch,SMS,2024-04-18,2024-06-12,134221.2,321800,9840,724,Pune,55
+CAMP0097,Retention Campaign 97,Retention,SMS,2024-10-09,2024-10-27,117760.18,497509,24599,1698,Mumbai,18
+CAMP0098,Discount Campaign 98,Brand Awareness,Influencer,2025-07-21,2025-08-21,96957.47,382521,19751,507,Pune,31
+CAMP0099,Brand Awareness Campaign 99,Product Launch,TV,2025-03-08,2025-04-14,162529.68,144459,2587,141,Pune,37
+CAMP0100,Retention Campaign 100,Acquisition,SMS,2025-02-03,2025-03-03,143380.85,485598,15521,749,National,28
+CAMP0101,Brand Awareness Campaign 101,Brand Awareness,TV,2025-07-30,2025-09-24,179979.53,64503,970,20,Chennai,56
+CAMP0102,Brand Awareness Campaign 102,Brand Awareness,TV,2025-03-14,2025-03-30,142181.18,471518,5554,92,Hyderabad,16
+CAMP0103,Retention Campaign 103,Product Launch,Meta Ads,2024-06-18,2024-08-13,199813.98,172042,4446,331,Pune,56
+CAMP0104,Brand Awareness Campaign 104,Retention,Email,2024-05-19,2024-06-17,115102.75,482238,28153,886,Chennai,29
+CAMP0105,Product Launch Campaign 105,Discount,Google Ads,2025-02-08,2025-03-20,6268.86,39853,1063,68,National,40
+CAMP0106,Product Launch Campaign 106,Product Launch,Email,2024-04-27,2024-06-05,41870.3,69459,2249,108,Chennai,39
+CAMP0107,Retention Campaign 107,Retention,Google Ads,2024-04-18,2024-05-17,68845.88,109732,2593,160,Pune,29
+CAMP0108,Retention Campaign 108,Retention,Meta Ads,2024-09-24,2024-11-22,99600.22,253549,11332,286,Pune,59
+CAMP0109,Discount Campaign 109,Acquisition,TV,2025-08-17,2025-10-09,124904.69,145103,7440,208,Mumbai,53
+CAMP0110,Retention Campaign 110,Retention,Google Ads,2024-11-08,2024-11-25,54616.21,128547,5963,109,Mumbai,17
+CAMP0111,Acquisition Campaign 111,Discount,Email,2025-08-05,2025-08-31,46457.98,401757,7094,174,Pune,26
+CAMP0112,Acquisition Campaign 112,Brand Awareness,Influencer,2024-11-14,2024-12-11,76912.75,132573,910,69,Mumbai,27
+CAMP0113,Product Launch Campaign 113,Acquisition,TV,2025-03-13,2025-04-02,143884.65,357293,19907,1490,Hyderabad,20
+CAMP0114,Retention Campaign 114,Retention,Influencer,2024-04-21,2024-05-14,51638.21,31319,1829,17,Pune,23
+CAMP0115,Retention Campaign 115,Retention,Google Ads,2024-08-10,2024-09-12,168333.33,426707,21100,352,Chennai,33
+CAMP0116,Acquisition Campaign 116,Brand Awareness,SMS,2024-08-29,2024-09-18,95029.25,434281,3792,249,Delhi,20
+CAMP0117,Retention Campaign 117,Acquisition,SMS,2024-11-15,2024-12-22,45363.72,50449,367,2,Chennai,37
+CAMP0118,Acquisition Campaign 118,Acquisition,SMS,2024-01-27,2024-02-15,49093.32,115181,5662,92,Bengaluru,19
+CAMP0119,Retention Campaign 119,Discount,Email,2025-02-04,2025-02-22,84443.08,396384,9883,666,Chennai,18
+CAMP0120,Brand Awareness Campaign 120,Discount,SMS,2024-09-29,2024-11-12,141245.15,211861,9354,356,Chennai,44
+CAMP0121,Acquisition Campaign 121,Brand Awareness,Meta Ads,2024-12-10,2025-01-27,60217.43,309684,3227,248,Pune,48
+CAMP0122,Discount Campaign 122,Retention,TV,2025-02-21,2025-04-01,129585.21,24158,1393,24,National,39
+CAMP0123,Product Launch Campaign 123,Brand Awareness,SMS,2025-06-19,2025-07-29,135287.42,391821,4639,242,Bengaluru,40
+CAMP0124,Retention Campaign 124,Retention,Influencer,2024-11-17,2024-12-25,129041.12,356722,20472,434,Hyderabad,38
+CAMP0125,Brand Awareness Campaign 125,Discount,TV,2025-06-05,2025-07-28,42677.31,149031,2922,93,Delhi,53
+CAMP0126,Acquisition Campaign 126,Product Launch,SMS,2025-07-05,2025-08-31,159305.44,160728,1059,27,Delhi,57
+CAMP0127,Brand Awareness Campaign 127,Brand Awareness,Influencer,2024-06-28,2024-07-29,165165.13,414675,17903,191,Bengaluru,31
+CAMP0128,Discount Campaign 128,Acquisition,Email,2024-10-24,2024-11-20,173040.47,267964,2970,202,Pune,27
+CAMP0129,Brand Awareness Campaign 129,Discount,SMS,2025-09-06,2025-10-26,110522.64,493968,13281,163,Pune,50
+CAMP0130,Discount Campaign 130,Retention,Meta Ads,2024-02-28,2024-04-20,152602.17,498277,23882,1387,Hyderabad,52
+CAMP0131,Retention Campaign 131,Acquisition,Google Ads,2025-04-08,2025-05-21,118544.89,79655,2422,67,Mumbai,43
+CAMP0132,Brand Awareness Campaign 132,Product Launch,Meta Ads,2025-02-11,2025-03-02,188559.7,444731,13589,110,Delhi,19
+CAMP0133,Acquisition Campaign 133,Product Launch,Meta Ads,2025-04-28,2025-05-29,184217.4,497643,14044,765,Bengaluru,31
+CAMP0134,Product Launch Campaign 134,Retention,Influencer,2025-06-26,2025-08-01,98788.55,203360,1505,83,Chennai,36
+CAMP0135,Discount Campaign 135,Discount,TV,2025-04-04,2025-04-23,57556.54,358178,2640,143,Hyderabad,19
+CAMP0136,Product Launch Campaign 136,Acquisition,SMS,2025-01-21,2025-03-15,66327.13,433718,14298,531,National,53
+CAMP0137,Retention Campaign 137,Discount,Google Ads,2024-09-09,2024-10-09,153465.95,445060,22819,295,National,30
+CAMP0138,Discount Campaign 138,Discount,SMS,2024-11-29,2024-12-21,181808.88,371645,4691,308,Mumbai,22
+CAMP0139,Brand Awareness Campaign 139,Product Launch,Meta Ads,2024-09-16,2024-11-09,149852.34,182433,7591,242,National,54
+CAMP0140,Retention Campaign 140,Product Launch,TV,2025-08-18,2025-10-06,22638.26,385133,21997,324,Bengaluru,49
+CAMP0141,Discount Campaign 141,Brand Awareness,SMS,2024-11-23,2024-12-20,128283.02,364078,12682,936,Delhi,27
+CAMP0142,Brand Awareness Campaign 142,Brand Awareness,Email,2025-09-17,2025-10-16,7147.62,333850,17442,91,Chennai,29
+CAMP0143,Brand Awareness Campaign 143,Discount,Google Ads,2024-11-29,2025-01-09,39186.44,91953,5414,223,National,41
+CAMP0144,Retention Campaign 144,Acquisition,TV,2024-12-21,2025-01-19,17456.72,485750,3538,231,Pune,29
+CAMP0145,Product Launch Campaign 145,Product Launch,SMS,2024-10-03,2024-11-17,173385.12,196540,3594,114,Pune,45
+CAMP0146,Discount Campaign 146,Acquisition,Google Ads,2024-07-23,2024-09-16,60353.19,13017,471,4,Bengaluru,55
+CAMP0147,Acquisition Campaign 147,Brand Awareness,Meta Ads,2025-04-19,2025-05-12,199684.39,285769,4202,78,Delhi,23
+CAMP0148,Retention Campaign 148,Acquisition,Meta Ads,2024-02-29,2024-03-21,129079.7,191153,2042,36,Pune,21
+CAMP0149,Acquisition Campaign 149,Product Launch,Email,2024-11-25,2024-12-16,102862.89,413357,20063,1405,National,21
+CAMP0150,Product Launch Campaign 150,Product Launch,Email,2024-08-08,2024-09-03,15304.43,159855,7128,522,Hyderabad,26
